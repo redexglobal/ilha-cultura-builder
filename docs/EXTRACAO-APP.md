@@ -43,7 +43,7 @@ agente"); runtime rodando "**Builders Bot × Claude Fable 5.1**".
 - Caddy com `voz.`, `omni.`, `ecossistema.kairosdigital.space`; gancho git:
   remote `cidade` e `vps` apontando para `kairos-maestro:/root/...`.
 - Padrão de ilha adotado aqui: pasta própria `/root/ilha-cultura-builder`,
-  processo pm2 `ilha-cultura-builder`, porta 8796, domínio
+  processo pm2 `ilha-cultura-builder`, porta 8798, domínio
   `builders.kairosdigital.space`.
 
 ## 4. O que o clone trouxe para dentro da ilha

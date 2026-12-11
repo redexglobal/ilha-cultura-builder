@@ -16,7 +16,8 @@ no padrão das ilhas existentes (`/root/ilha/agents/*.js` + pm2).
 
 ## Links
 
-- Ilha: https://builders.kairosdigital.space (VPS `kairos-maestro`, porta 8796)
+- Ilha: https://builders.2-24-199-205.sslip.io (VPS `kairos-maestro`, porta 8798)
+- Domínio próprio (quando o DNS registrar o subdomínio): https://builders.kairosdigital.space
 - Repo: https://github.com/redexglobal/ilha-cultura-builder
 - Zip para importar no app: `~/Downloads/cidade-viva-squad-v2.zip`
   (Builders Bot → Server settings → Import → escolher o zip)

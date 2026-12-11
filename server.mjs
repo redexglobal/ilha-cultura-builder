@@ -14,7 +14,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const dir = dirname(fileURLToPath(import.meta.url));
-const PORT = Number(process.env.PORT || 8796);
+const PORT = Number(process.env.PORT || 8798);
 
 function manifest() {
   return JSON.parse(readFileSync(join(dir, "squad", "buildersbot-import.json"), "utf8"));

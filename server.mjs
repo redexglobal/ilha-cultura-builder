@@ -61,7 +61,7 @@ function pagina(m) {
 <body>
 <header>
   <h1>Ilha da Cultura Builder</h1>
-  <p>Squad aberto da Cidade Viva (Kairós Digital) · ${m.agents.length} bots · ${m.channels.length} canais · ${esc(m.source?.exportedAt || "")}</p>
+  <p>Squad aberto da Cidade Viva (Kairós Digital) · ${m.agents.length} bots · ${m.channels.length} canais · ${esc(m.source?.exportedAt || "")} · <a class="link" href="/sexta">Fábrica Aberta</a></p>
 </header>
 <div class="grid">${cards}</div>
 <section>
@@ -69,6 +69,45 @@ function pagina(m) {
   <ul>${canais}</ul>
 </section>
 </body></html>`;
+}
+
+function inline(s) {
+  return esc(s)
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/\*(.+?)\*/g, "<em>$1</em>")
+    .replace(/`(.+?)`/g, "<code>$1</code>");
+}
+
+function fabricaHtml() {
+  let md;
+  try { md = readFileSync(join(dir, "docs", "FABRIKA-ABERTA-01.md"), "utf8"); }
+  catch { return "<p>Sem edição desta semana.</p>"; }
+  const corpo = md.split("\n").map((ln) => {
+    const h = ln.match(/^(#{1,4})\s+(.*)$/);
+    if (h) return `<h${h[1].length}>${inline(h[2])}</h${h[1].length}>`;
+    if (/^>\s?/.test(ln)) return `<blockquote>${inline(ln.replace(/^>\s?/, ""))}</blockquote>`;
+    if (/^-\s+/.test(ln)) return `<li>${inline(ln.slice(2))}</li>`;
+    if (!ln.trim()) return "";
+    return `<p>${inline(ln)}</p>`;
+  }).join("\n").replace(/(<li>[\s\S]*?<\/li>\n?)+/g, (x) => `<ul>${x}</ul>`);
+  return `<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fábrica Aberta — Ilha da Cultura Builder</title>
+<style>
+  body{margin:0;background:#0e1116;color:#e8eaed;font:15px/1.6 system-ui,sans-serif}
+  a.link{color:#8ab4f8;text-decoration:none}
+  .fabrica{max-width:780px;margin:0 auto;padding:24px}
+  .fabrica h1{font-size:24px}.fabrica h2{font-size:17px;margin-top:28px}
+  .fabrica p,.fabrica li{color:#bdc1c6}
+  .fabrica blockquote{border-left:3px solid #8ab4f8;margin:16px 0;padding:4px 16px;color:#e8eaed}
+  .fabrica em{color:#7a8089;font-size:13px}
+  .voltar{display:inline-block;margin:8px 0 0;font-size:13px}
+</style></head>
+<body><div class="fabrica">
+<a class="link voltar" href="/">← Voltar à ilha</a>
+${corpo}
+</div></body></html>`;
 }
 
 const server = createServer((req, res) => {
@@ -86,6 +125,10 @@ const server = createServer((req, res) => {
     if (url === "/api/channels") {
       res.writeHead(200, { "content-type": "application/json" });
       return res.end(JSON.stringify(m.channels));
+    }
+    if (url === "/sexta") {
+      res.writeHead(200, { "content-type": "text/html; charset=utf-8" });
+      return res.end(fabricaHtml());
     }
     if (url === "/" || url === "/index.html") {
       res.writeHead(200, { "content-type": "text/html; charset=utf-8" });

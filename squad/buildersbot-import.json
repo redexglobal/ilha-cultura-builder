@@ -1919,6 +1919,18 @@
           "product": "Painel de Carnes",
           "text": "Vitrine viva na TV da loja com checkout Pix: R$ 150/mês por TV. Açougue que fecha às 22h com o Vendedor WPP no WhatsApp.",
           "link": "https://vertentes-kairos.vercel.app"
+        },
+        {
+          "date": "11/12/2026",
+          "product": "Vendedor WPP — Açougue",
+          "text": "Bot de WhatsApp que manda foto do corte do dia, orça por quilo e fecha no Pix às 22h. R$ 500/697/997 por mês. Página viva no link.",
+          "link": "https://vendedor-wpp-acougue.vercel.app"
+        },
+        {
+          "date": "11/12/2026",
+          "product": "Painel de Ofertas na TV",
+          "text": "HUD na telão do açougue girando cortes e preços do dia: fonte de 10 metros, troca sozinho. R$ 150 por TV/mês.",
+          "link": "https://painel-carnes.vercel.app"
         }
       ]
     },
@@ -1976,6 +1988,12 @@
           "product": "50 Ganchos + e-book",
           "text": "Tripwire de R$ 29: 50 ganchos de venda prontos para o seu negócio. E-book \"Robôs Que Vendem\" por R$ 97.",
           "link": "https://vertentes-kairos.vercel.app"
+        },
+        {
+          "date": "11/12/2026",
+          "product": "Link na Bio que Vende",
+          "text": "Um link só com WhatsApp, ofertas, horários e como chegar: a partir de R$ 150. Demo viva no link.",
+          "link": "https://link-in-bio-29.vercel.app"
         }
       ]
     },
@@ -2001,7 +2019,7 @@
       "posts": [
         {
           "date": "11/12/2026",
-          "product": "Catálogo das 75 vertentes",
+          "product": "Catálogo das 79 vertentes",
           "text": "Toda a vitrine Kairós no ar: escolha a vertente do seu negócio e veja o produto pronto.",
           "link": "https://vertentes-kairos.vercel.app"
         }
@@ -2153,6 +2171,12 @@
           "product": "Agência 24h",
           "text": "Instagram do cliente no automático: pauta, criativo, publicação e relatório. R$ 497/mês.",
           "link": "https://vertentes-kairos.vercel.app"
+        },
+        {
+          "date": "11/12/2026",
+          "product": "Recepção 24/7 — Barbearia",
+          "text": "Recepcionista que marca na agenda, lembra um dia antes e confirma: R$ 400/900/1.500 por mês. Demo viva no link.",
+          "link": "https://recepcao-24-7-barbearia.vercel.app"
         }
       ]
     },

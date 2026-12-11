@@ -1864,6 +1864,14 @@
       "routines": [],
       "memories": [
         "Caixa confere com caixa.py, vendas CSV e sales.json — nunca com memória."
+      ],
+      "posts": [
+        {
+          "date": "11/12/2026",
+          "product": "Combo Fábrica 24h",
+          "text": "Agência 24h + Vendedor WPP no mesmo mês: R$ 897/mês para os 5 primeiros clientes. Depois disso, volta ao preço de catálogo.",
+          "link": "https://vertentes-kairos.vercel.app"
+        }
       ]
     },
     {
@@ -1879,7 +1887,15 @@
       ],
       "lead": "maestro",
       "routines": [],
-      "memories": []
+      "memories": [],
+      "posts": [
+        {
+          "date": "11/12/2026",
+          "product": "Clone do Dono",
+          "text": "A voz do dono vendendo no grupo e no direct enquanto ele dorme. Trial de 7 dias no Builders Bot.",
+          "link": "https://vertentes-kairos.vercel.app"
+        }
+      ]
     },
     {
       "key": "vertentes-acougue",
@@ -1896,7 +1912,15 @@
       ],
       "lead": "maestro",
       "routines": [],
-      "memories": []
+      "memories": [],
+      "posts": [
+        {
+          "date": "11/12/2026",
+          "product": "Painel de Carnes",
+          "text": "Vitrine viva na TV da loja com checkout Pix: R$ 150/mês por TV. Açougue que fecha às 22h com o Vendedor WPP no WhatsApp.",
+          "link": "https://vertentes-kairos.vercel.app"
+        }
+      ]
     },
     {
       "key": "vertentes-agro",
@@ -1915,7 +1939,15 @@
       ],
       "lead": "maestro",
       "routines": [],
-      "memories": []
+      "memories": [],
+      "posts": [
+        {
+          "date": "11/12/2026",
+          "product": "Vendedor WPP",
+          "text": "Fechamento no campo: o bot orça pela foto do produto e marca a entrega. R$ 500–3.000/mês.",
+          "link": "https://vertentes-kairos.vercel.app"
+        }
+      ]
     },
     {
       "key": "vertentes-base",
@@ -1937,7 +1969,15 @@
       ],
       "lead": "maestro",
       "routines": [],
-      "memories": []
+      "memories": [],
+      "posts": [
+        {
+          "date": "11/12/2026",
+          "product": "50 Ganchos + e-book",
+          "text": "Tripwire de R$ 29: 50 ganchos de venda prontos para o seu negócio. E-book \"Robôs Que Vendem\" por R$ 97.",
+          "link": "https://vertentes-kairos.vercel.app"
+        }
+      ]
     },
     {
       "key": "vertentes-cidade",
@@ -1957,7 +1997,15 @@
       ],
       "lead": "maestro",
       "routines": [],
-      "memories": []
+      "memories": [],
+      "posts": [
+        {
+          "date": "11/12/2026",
+          "product": "Catálogo das 75 vertentes",
+          "text": "Toda a vitrine Kairós no ar: escolha a vertente do seu negócio e veja o produto pronto.",
+          "link": "https://vertentes-kairos.vercel.app"
+        }
+      ]
     },
     {
       "key": "vertentes-educacao",
@@ -1972,7 +2020,15 @@
       ],
       "lead": "maestro",
       "routines": [],
-      "memories": []
+      "memories": [],
+      "posts": [
+        {
+          "date": "11/12/2026",
+          "product": "Academy Kairos",
+          "text": "Formação para operar a própria máquina: R$ 497 de entrada + R$ 297/mês. 2 setups já vendidos.",
+          "link": "https://vertentes-kairos.vercel.app"
+        }
+      ]
     },
     {
       "key": "vertentes-imobiliaria",
@@ -1992,7 +2048,15 @@
       ],
       "lead": "maestro",
       "routines": [],
-      "memories": []
+      "memories": [],
+      "posts": [
+        {
+          "date": "11/12/2026",
+          "product": "Operador Autônomo",
+          "text": "Lead de imóvel respondido às 22h com orçamento e visita marcada. Setup R$ 2.000 + R$ 1.200/mês.",
+          "link": "https://vertentes-kairos.vercel.app"
+        }
+      ]
     },
     {
       "key": "vertentes-oficinas",
@@ -2009,7 +2073,15 @@
       ],
       "lead": "maestro",
       "routines": [],
-      "memories": []
+      "memories": [],
+      "posts": [
+        {
+          "date": "11/12/2026",
+          "product": "Vendedor WPP",
+          "text": "Orçamento por foto do cliente no WhatsApp, com follow-up de 4 toques em 7 dias. Sem formulário, sem reunião.",
+          "link": "https://vertentes-kairos.vercel.app"
+        }
+      ]
     },
     {
       "key": "vertentes-restaurantes",
@@ -2025,7 +2097,15 @@
       ],
       "lead": "maestro",
       "routines": [],
-      "memories": []
+      "memories": [],
+      "posts": [
+        {
+          "date": "11/12/2026",
+          "product": "Voz de Recepção",
+          "text": "O telefone do restaurante atendendo em 7 segundos, à noite e no domingo. R$ 500–3.000/mês conforme o volume.",
+          "link": "https://vertentes-kairos.vercel.app"
+        }
+      ]
     },
     {
       "key": "vertentes-saude",
@@ -2040,7 +2120,15 @@
       ],
       "lead": "maestro",
       "routines": [],
-      "memories": []
+      "memories": [],
+      "posts": [
+        {
+          "date": "11/12/2026",
+          "product": "Voz de Recepção",
+          "text": "Clínica com secretária ocupada: o bot confirma consulta e tira dúvida de horário. Manda \"WPP\" que a demo roda ao vivo.",
+          "link": "https://vertentes-kairos.vercel.app"
+        }
+      ]
     },
     {
       "key": "vertentes-servicos",
@@ -2058,7 +2146,15 @@
       ],
       "lead": "maestro",
       "routines": [],
-      "memories": []
+      "memories": [],
+      "posts": [
+        {
+          "date": "11/12/2026",
+          "product": "Agência 24h",
+          "text": "Instagram do cliente no automático: pauta, criativo, publicação e relatório. R$ 497/mês.",
+          "link": "https://vertentes-kairos.vercel.app"
+        }
+      ]
     },
     {
       "key": "vertentes-supermercado",
@@ -2083,7 +2179,15 @@
       ],
       "lead": "maestro",
       "routines": [],
-      "memories": []
+      "memories": [],
+      "posts": [
+        {
+          "date": "11/12/2026",
+          "product": "Painel de Carnes + e-book",
+          "text": "Açougue do mercado com vitrine na TV e a equipe treinada pelo e-book \"Robôs Que Vendem\" (R$ 97).",
+          "link": "https://vertentes-kairos.vercel.app"
+        }
+      ]
     }
   ]
 }

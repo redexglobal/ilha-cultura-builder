@@ -36,8 +36,10 @@ function pagina(m) {
       <p class="meta"><code>${esc(a.key)}</code> · ${sk} skills · ${ro} rotinas</p>
     </article>`;
   }).join("\n");
-  const canais = (m.channels || []).map((c) =>
-    `<li><strong>${esc(c.name)}</strong> — ${esc(c.title || "")} · ${c.members.length} membros · lead ${esc(c.lead)}</li>`).join("\n");
+  const canais = (m.channels || []).map((c) => {
+    const posts = (c.posts || []).map((p) => `<li class="post"><strong>${esc(p.date)}</strong> — ${esc(p.text)} <a class="postlink" href="${esc(p.link)}">${esc(p.product)}</a></li>`).join("");
+    return `<li><strong>${esc(c.name)}</strong> — ${esc(c.title || "")} · ${c.members.length} membros · lead ${esc(c.lead)}${posts ? `<ul>${posts}</ul>` : ""}</li>`;
+  }).join("\n");
   return `<!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -57,6 +59,8 @@ function pagina(m) {
   section{padding:8px 24px 32px}
   section h3{font-size:14px;color:#9aa0a6;font-weight:600}
   ul{color:#bdc1c6;font-size:13px}
+  .post{margin:4px 0;color:#bdc1c6}
+  .postlink{color:#8ab4f8}
 </style></head>
 <body>
 <header>
